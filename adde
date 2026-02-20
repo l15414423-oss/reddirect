@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="3;url=https://apextry.com/go/francy11?apx=ld0c0503">
+    <title>Redirecionando…</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 20%;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+        .box {
+            display: inline-block;
+            padding: 25px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+        .count {
+            font-size: 48px;
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>Você será redirecionado em <span class="count" id="contador">3</span> segundos…</p>
+        <p>Se não for redirecionado automaticamente, <a href="https://apextry.com/go/francy11?apx=ld0c0503">clique aqui</a>.</p>
+    </div>
+
+    <script>
+        let tempo = 3;
+        const elem = document.getElementById("contador");
+
+        const intervalo = setInterval(() => {
+            tempo--;
+            if (tempo <= 0) {
+                clearInterval(intervalo);
+            }
+            elem.textContent = tempo;
+        }, 1000);
+    </script>
+</body>
+</html>
